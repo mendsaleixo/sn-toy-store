@@ -3,6 +3,7 @@
         <element label="Desconto" max_length="40" name="desconto" type="boolean"/>
         <element label="Nome do Cliente" max_length="100" name="nome_do_cliente" type="string"/>
         <element label="Data de entrega" max_length="40" name="data_de_entrega" type="glide_date"/>
+        <element label="Telefone" max_length="40" name="telefone" type="string"/>
         <element display="true" label="Produto" mandatory="true" max_length="32" name="produto" reference="x_49127_toy_store_produto" type="reference"/>
     </element>
 </database>

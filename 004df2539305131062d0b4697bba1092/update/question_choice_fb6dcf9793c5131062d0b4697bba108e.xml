@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Prioridade">ab6dcf9793c5131062d0b4697bba107a</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 19:44:02</sys_created_on>
+        <sys_id>fb6dcf9793c5131062d0b4697bba108e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Crítico</sys_name>
+        <sys_package display_value="Toy Store" source="x_49127_toy_store">004df2539305131062d0b4697bba1092</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Toy Store">004df2539305131062d0b4697bba1092</sys_scope>
+        <sys_update_name>question_choice_fb6dcf9793c5131062d0b4697bba108e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 19:44:02</sys_updated_on>
+        <text>Crítico</text>
+        <value>1</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=fb6dcf9793c5131062d0b4697bba108e"/>
+</record_update>

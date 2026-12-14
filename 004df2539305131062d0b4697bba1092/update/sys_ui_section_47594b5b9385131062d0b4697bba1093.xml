@@ -4,13 +4,13 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>a7698f5b9385131062d0b4697bba1028</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>928d07d793c5131062d0b4697bba1053</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>produto</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>63698f5b9385131062d0b4697bba1029</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>5e8d07d793c5131062d0b4697bba1053</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,125 +32,139 @@
             <element>nome_do_cliente</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>2f698f5b9385131062d0b4697bba1029</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>1a8d07d793c5131062d0b4697bba1054</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>telefone</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>9a8d07d793c5131062d0b4697bba1061</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>data_de_entrega</element>
-            <position>3</position>
+            <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>e7698f5b9385131062d0b4697bba102a</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>568d07d793c5131062d0b4697bba1062</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>desconto</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>a3698f5b9385131062d0b4697bba102b</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>128d07d793c5131062d0b4697bba1063</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>5</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>6f698f5b9385131062d0b4697bba102b</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>da8d07d793c5131062d0b4697bba1063</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>state</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>2b698f5b9385131062d0b4697bba102c</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>968d07d793c5131062d0b4697bba1064</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>assignment_group</element>
-            <position>7</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>e3698f5b9385131062d0b4697bba102d</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>528d07d793c5131062d0b4697bba1065</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>assigned_to</element>
-            <position>8</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>af698f5b9385131062d0b4697bba102d</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>1e8d07d793c5131062d0b4697bba1065</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>9</position>
+            <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>6b698f5b9385131062d0b4697bba102e</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>d68d07d793c5131062d0b4697bba1066</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>comments</element>
-            <position>10</position>
+            <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 19:26:33</sys_created_on>
-            <sys_id>27698f5b9385131062d0b4697bba102f</sys_id>
+            <sys_created_on>2026-12-14 19:44:29</sys_created_on>
+            <sys_id>928d07d793c5131062d0b4697bba1067</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_49127_toy_store_pedido" sys_domain="global" view="Default view">47594b5b9385131062d0b4697bba1093</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 19:26:33</sys_updated_on>
+            <sys_updated_on>2026-12-14 19:44:29</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
