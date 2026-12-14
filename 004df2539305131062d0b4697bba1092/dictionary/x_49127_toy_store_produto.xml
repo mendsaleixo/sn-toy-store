@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5ab5871f9345131062d0b4697bba1042" label="Produto" max_length="40" name="x_49127_toy_store_produto" type="collection">
+        <element default="true" label="Ativo" mandatory="true" max_length="40" name="ativo" type="boolean"/>
+        <element display="true" label="Nome" mandatory="true" max_length="35" name="nome" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Marca" mandatory="true" max_length="40" name="marca" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Estrela" sequence="10" value="estrela"/>
+                <element inactive_on_update="false" label="Bandeirante" sequence="40" value="bandeirante"/>
+                <element inactive_on_update="false" label="Candide" sequence="30" value="candide"/>
+                <element inactive_on_update="false" label="Grow" sequence="20" value="grow"/>
+                <element inactive_on_update="false" label="Xalingo" sequence="50" value="xalingo"/>
+            </choice>
+        </element>
+        <element label="Website" max_length="1024" name="website" type="url"/>
+        <element label="Descrição" max_length="255" name="descricao" type="string"/>
+        <element label="Categoria" mandatory="true" max_length="32" name="categoria" reference="x_49127_toy_store_categoria" type="reference"/>
+        <element label="Imagem" max_length="40" name="imagem" type="user_image"/>
+        <index name="index">
+            <element name="categoria"/>
+        </index>
+    </element>
+</database>

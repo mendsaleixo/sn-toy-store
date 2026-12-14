@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="28d647139385131062d0b4697bba1098" extends="sys_import_set_row" label="Produto Importacao" max_length="40" name="x_49127_toy_store_produto_importacao" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Nome" label="Nome" max_length="40" name="u_nome" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Marca" label="Marca" max_length="40" name="u_marca" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Categoria" label="Categoria" max_length="40" name="u_categoria" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Ativo" label="Ativo" max_length="40" name="u_ativo" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Descrição" label="Descrição" max_length="102" name="u_rplcd_n_ascii_1294927794" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Website" label="Website" max_length="40" name="u_website" type="string"/>
+    </element>
+</database>
