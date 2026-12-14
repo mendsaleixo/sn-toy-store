@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="eb088f179385131062d0b4697bba1036" extends="task" label="Ouvidoria" max_length="40" name="x_49127_toy_store_ouvidoria" type="collection">
+        <element display="true" label="Tipo do problema" max_length="35" name="tipo_do_problema" type="string"/>
+        <element label="Follow up" max_length="40" name="follow_up_cliente" type="boolean"/>
+    </element>
+</database>
