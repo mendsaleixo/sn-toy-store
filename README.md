@@ -21,14 +21,14 @@ Uma loja de brinquedos controlava produtos, pedidos e reclamações fora de um s
 
 ## Etapas
 
-| Lab | O que foi feito | Commits |
-|---|---|---|
-| LAB 01 | Plugin de tradução pt-BR e preferências do usuário | Configuração da instância, fora do Source Control |
-| [LAB 02](docs/prints/lab02-produtos.jpg) | Papéis, modelo de dados, importação de produtos e menu | `ba845c6` a `d663d42` |
-| [LAB 03](docs/prints/lab03-fluxo.jpg) | Catálogo, Record Producer e fluxo de pedidos críticos | `caf2d7c` a `95bf313` |
-| [LAB 04](docs/prints/portal.jpg) | Service Portal | `b6f9121` |
-| [LAB 05](docs/prints/dashboard.jpg) | Usuários, grupos, dados de exemplo e dashboard | `f615238` |
-| [LAB 06](docs/prints/workspace.jpg) | Os seis extras: confirmação, lista de produtos, CEP, workspace, melhorias no portal e aprovação | `aa1ee0f` a `f9757cd` |
+| Lab | O que foi feito |
+|---|---|
+| LAB 01 | Plugin de tradução pt-BR e preferências do usuário |
+| [LAB 02](docs/prints/lab02-produtos.jpg) | Papéis, modelo de dados, importação de produtos e menu |
+| [LAB 03](docs/prints/lab03-fluxo.jpg) | Catálogo, Record Producer e fluxo de pedidos críticos |
+| [LAB 04](docs/prints/portal.jpg) | Service Portal |
+| [LAB 05](docs/prints/dashboard.jpg) | Usuários, grupos, dados de exemplo e dashboard |
+| [LAB 06](docs/prints/workspace.jpg) | Os seis extras: confirmação, lista de produtos, CEP, workspace, melhorias no portal e aprovação |
 
 Clique no nome do lab para ver o print.
 
