@@ -5,7 +5,7 @@
         <background_image>39d38ceb9341531062d0b4697bba103d</background_image>
         <background_style>cover</background_style>
         <bootstrap_alt>false</bootstrap_alt>
-        <class_name/>
+        <class_name>toy-banner</class_name>
         <container_class_name/>
         <name>Toy Store Home - Container 1</name>
         <order>1</order>
@@ -16,14 +16,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-14 23:40:34</sys_created_on>
         <sys_id>d0938cab9341531062d0b4697bba105c</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Toy Store Home - Container 1</sys_name>
         <sys_package display_value="Toy Store" source="x_49127_toy_store">004df2539305131062d0b4697bba1092</sys_package>
         <sys_policy/>
         <sys_scope display_value="Toy Store">004df2539305131062d0b4697bba1092</sys_scope>
         <sys_update_name>sp_container_d0938cab9341531062d0b4697bba105c</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-14 23:41:47</sys_updated_on>
+        <sys_updated_on>2026-12-15 11:29:53</sys_updated_on>
         <title/>
         <width>container</width>
     </sp_container>
