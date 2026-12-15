@@ -23,13 +23,12 @@ Uma loja de brinquedos controlava produtos, pedidos e reclamações fora de um s
 
 | Lab | O que foi feito | Commits |
 |---|---|---|
+| LAB 01 | Plugin de tradução pt-BR e preferências do usuário | Configuração da instância, fora do Source Control |
 | LAB 02 | Papéis, modelo de dados, importação de produtos e menu | `ba845c6` a `d663d42` |
 | LAB 03 | Catálogo, Record Producer e fluxo de pedidos críticos | `caf2d7c` a `95bf313` |
 | LAB 04 | Service Portal | `b6f9121` |
 | LAB 05 | Usuários, grupos, dados de exemplo e dashboard | `f615238` |
 | LAB 06 | Os seis extras: confirmação, lista de produtos, CEP, workspace, melhorias no portal e aprovação | `aa1ee0f` a `f9757cd` |
-
-O LAB 01 (tradução pt-BR da instância) não foi refeito: o PDI segue em inglês, como o material oficial.
 
 ## Decisões
 
