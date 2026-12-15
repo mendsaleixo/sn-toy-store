@@ -23,7 +23,7 @@ Uma loja de brinquedos controlava produtos, pedidos e reclamações fora de um s
 
 | Lab | O que foi feito |
 |---|---|
-| LAB 01 | Plugin de tradução pt-BR e preferências do usuário |
+| [LAB 01](docs/prints/lab01-preferencias.png) | Plugin de tradução pt-BR e preferências do usuário (print da 2ª edição: o lab é idêntico) |
 | [LAB 02](docs/prints/lab02-produtos.jpg) | Papéis, modelo de dados, importação de produtos e menu |
 | [LAB 03](docs/prints/lab03-fluxo.jpg) | Catálogo, Record Producer e fluxo de pedidos críticos |
 | [LAB 04](docs/prints/portal.jpg) | Service Portal |
