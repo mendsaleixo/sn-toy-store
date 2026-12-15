@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_49127_toy_store.ConsultaCep</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description>Consulta de CEP (ViaCEP) para o Record Producer Solicitar brinquedo</description>
+        <mobile_callable>false</mobile_callable>
+        <name>ConsultaCep</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ConsultaCep = Class.create();
+ConsultaCep.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    /* Chamado pelo client script do campo CEP (GlideAjax).
+       Consulta o ViaCEP pela REST Message "ViaCEP" e devolve o endereço em JSON. */
+    getEndereco: function() {
+        var cep = String(this.getParameter('sysparm_cep') || '').replace(/\D/g, '');
+        if (cep.length != 8)
+            return JSON.stringify({ erro: 'CEP inválido: use 8 números.' });
+
+        try {
+            var request = new sn_ws.RESTMessageV2('x_49127_toy_store.ViaCEP', 'Consultar CEP');
+            request.setStringParameterNoEscape('cep', cep);
+            var response = request.execute();
+
+            if (response.getStatusCode() != 200)
+                return JSON.stringify({ erro: 'Serviço de CEP indisponível no momento.' });
+
+            var body = JSON.parse(response.getBody());
+            if (body.erro)
+                return JSON.stringify({ erro: 'CEP não encontrado.' });
+
+            return JSON.stringify({
+                endereco: body.logradouro,
+                bairro: body.bairro,
+                cidade: body.localidade,
+                estado: body.uf
+            });
+        } catch (e) {
+            gs.error('ConsultaCep: ' + e);
+            return JSON.stringify({ erro: 'Falha ao consultar o CEP.' });
+        }
+    },
+
+    type: 'ConsultaCep'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 11:31:40</sys_created_on>
+        <sys_id>b856e22f9301171062d0b4697bba102f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ConsultaCep</sys_name>
+        <sys_package display_value="Toy Store" source="x_49127_toy_store">004df2539305131062d0b4697bba1092</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Toy Store">004df2539305131062d0b4697bba1092</sys_scope>
+        <sys_update_name>sys_script_include_b856e22f9301171062d0b4697bba102f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 11:31:40</sys_updated_on>
+    </sys_script_include>
+</record_update>
