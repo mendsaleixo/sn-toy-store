@@ -32,6 +32,10 @@ Uma loja de brinquedos controlava produtos, pedidos e reclamações fora de um s
 
 Clique no nome do lab para ver o print.
 
+## Versão para teste
+
+[`TOYSTORE_v1.0.0.xml`](update-sets/TOYSTORE_v1.0.0.xml): update set com a aplicação completa, pronto para importar num PDI ([como importar](https://github.com/mendsaleixo/servicenow-portfolio#como-importar-um-update-set-num-pdi)).
+
 ## Decisões
 
 - A consulta de CEP usa a ViaCEP no lugar da API dos Correios, que exige contrato.
