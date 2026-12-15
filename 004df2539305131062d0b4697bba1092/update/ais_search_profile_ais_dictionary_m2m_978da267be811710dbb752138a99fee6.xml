@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE">
+        <dictionary display_value="default_stop_word_dictionary">9865058bc7031010d1cfd9795cc26037</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="toy-store-workspace Search Profile">5b8da2670f811710479f5a38284c24e7</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 12:03:15</sys_created_on>
+        <sys_id>978da267be811710dbb752138a99fee6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>default_stop_word_dictionary.toy-store-workspace Search Profile</sys_name>
+        <sys_package display_value="Toy Store" source="x_49127_toy_store">004df2539305131062d0b4697bba1092</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Toy Store">004df2539305131062d0b4697bba1092</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_978da267be811710dbb752138a99fee6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 12:03:15</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+</record_update>

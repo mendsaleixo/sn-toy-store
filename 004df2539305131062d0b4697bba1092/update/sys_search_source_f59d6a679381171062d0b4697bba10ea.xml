@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_source">
+    <sys_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_49127_toy_store_ouvidoria">active=true<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <group/>
+        <name>Toy Store Workspace - x_49127_toy_store_ouvidoria</name>
+        <roles/>
+        <source_table>x_49127_toy_store_ouvidoria</source_table>
+        <sys_class_name>sys_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 12:03:24</sys_created_on>
+        <sys_id>f59d6a679381171062d0b4697bba10ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Toy Store Workspace - x_49127_toy_store_ouvidoria</sys_name>
+        <sys_package display_value="Toy Store" source="x_49127_toy_store">004df2539305131062d0b4697bba1092</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Toy Store">004df2539305131062d0b4697bba1092</sys_scope>
+        <sys_update_name>sys_search_source_f59d6a679381171062d0b4697bba10ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 12:03:24</sys_updated_on>
+    </sys_search_source>
+</record_update>
