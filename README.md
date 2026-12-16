@@ -8,6 +8,13 @@ Desafio do bootcamp Virada ServiceNow 1, da 4MATT (fevereiro e março de 2026). 
 
 Uma loja de brinquedos controlava produtos, pedidos e reclamações fora de um sistema. O desafio foi levar essa operação para uma aplicação escopada no ServiceNow, do cadastro ao painel de gestão, e depois cumprir seis desafios extras.
 
+## Como funciona
+
+1. O cliente pede um brinquedo pelo portal `/toy`, e o endereço é preenchido pela consulta de CEP.
+2. O gerente de quem abriu o pedido aprova. Se rejeitar, o pedido é encerrado e quem abriu recebe um e-mail.
+3. Aprovado, o pedido vai para o time. Pedidos críticos avisam o time por e-mail, e o estado acompanha a atribuição.
+4. O time atende pelo workspace, com as listas de Pedido e Ouvidoria, e a gestão acompanha tudo no dashboard.
+
 ## O que a aplicação tem
 
 - Aplicação escopada (`x_49127_toy_store`) com papéis `toy_admin` e `toy_user`
@@ -18,6 +25,10 @@ Uma loja de brinquedos controlava produtos, pedidos e reclamações fora de um s
 - Consulta de CEP no formulário: Client Script, GlideAjax, Script Include e REST Message (ViaCEP)
 - Service Portal `/toy` com tema, menu e home próprios, página de produtos e lista "Meus Pedidos"
 - Dashboard no Platform Analytics e um Workspace com as listas de Pedido e Ouvidoria
+
+## Habilidades
+
+Aplicação escopada · Source Control · Update Sets · Import Set e Transform Map · Extensão da Task · ACLs · Service Catalog e Record Producer · Flow Designer · Client Script, GlideAjax, Script Include e REST Message · Service Portal · Platform Analytics · Workspace
 
 ## Etapas
 
